@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap');
+   nav{
+      background: rgb(46,45,59);
+background: linear-gradient(90deg, rgba(28, 28, 34, 0.872) 0%, rgba(16, 22, 37, 0.76) 35%, rgba(29,32,45,0.8155637254901961) 100%);
+    }
+    .text1{
+    font-size: 35px;
+    /* font-weight: bolder; */
+    margin-top: 20px;
+    /* font-style: italic; */
+    color:#f1f1f7;
+    font-family: 'Orbitron', sans-serif;
+}
+    .main{
+    display: flex;
+    height: 80px;
+    margin-left: 46%;
+    margin-bottom: 50px;
+    margin-top: 30px;
+}
+.card-title{
+    color: rgb(3, 3, 94);
+    font-size: 25px;
+}
+#p{
+    font-size: 22px;
+    font-weight: bolder;
+}
+/* This is for Button */
+.button{
+    color: #fff;
+    border: none;
+    background-color: rgb(37, 37, 37);
+    font-size: 15px;
+    margin-left: 70%;
+    border-radius: 15px;
+    width: 100px;
+    height: 35px;
+}
+.contact{
+    background-color: #2c2a2a;
+    }
+    .contact-info{
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(160px, auto));
+    }
+    .first-info img{
+        width: 120px;
+        height: auto;
+        /* border-radius: 50%; */
+    }
+    .card-img-top{
+      padding: 50px;
+    }
+    .contact-info h4{
+        margin-top: 20px;
+        color: #ffffff;
+        font-size: 1.2rem;
+        text-transform: uppercase;
+        margin-bottom: 10px;
+        font-weight: bolder;
+    }
+    .contact-info p{
+        color: #d8d0d0;
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 1.5;
+        margin-bottom: 10px;
+        cursor: pointer;
+        transition: all .42s;
+    }
+    a{
+        text-decoration: none;
+    }
+    .contact-info p:hover{
+        color: #ee1c47;
+    
+    }
+    .social-icon i{
+        margin-top: 50px;
+        color: #565656;
+        margin-right: 10px;
+        font-size: 35px;
+        transition: all .42s;
+    }
+    .social-icon i:hover{
+        transform: scale(1.3);
+    }
+    .social-icon #a:hover{
+        color: #4267B3;
+    }
+    .social-icon #b:hover{
+        color: #d00ebf;
+    }
+    .social-icon #c:hover{
+        color: rgba(44, 44, 221, 0.829);
+    }
+    .social-icon #d:hover{
+        color: rgb(8, 174, 230);
+    }
+    .social-icon #e:hover{
+        color: red;
+    }
+    .end-text{
+        color: #d8d0d0;
+        text-align: center;
+        padding: 20px;
+    }
+    .end-text p{
+        color: #8b8686;
+        text-transform: capitalize;
+    }
+    /* For Subscribe Button */
+    #subscribeButton {
+        background-color: red;
+        border: none;
+        color: white;
+        padding: 15px 32px;
+        text-align: center;
+        text-decoration: none;
+        display: inline-block;
+        font-size: 16px;
+        margin-top: 20px;
+        margin-bottom: 20px;
+        margin-left: 32px;
+        cursor: pointer;
+        border-radius: 8px;
+      }
+      h4{
+        margin-left: 40px;
+      }
+      .p{
+        margin-left: 40px;
+      }

@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Comparison</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet"
+  href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+  <link rel="stylesheet" href="compare.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark px-5 ">
+    <div class="container-fluid">
+
+      <p class="text1">Liberty <span>Electronics</span></p>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 fs-6">
+          <li class="nav-item">
+        <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <li class="nav-item">
+            <a class="nav-link" href="aboutus.html">About Us</a>
+          </li>
+
+
+          <li class="nav-item">
+            <a class="nav-link" href="blog.html">BLOG</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#locator">Location</a>
+          </li>
+
+          <li>
+            <a href="contactus.html"><input type="button" value="Contact Us"
+                style="background-color: transparent; color: rgba(255, 255, 255, 0.568); border: none; margin-top: 8px;"></a>
+          </li>
+
+
+
+        </ul>
+
+      </div>
+    </div>
+
+  </nav>
+
+  <h1 class="text-center">Product Comparison</h1>
+  <div class="container">
+    <div class="row">
+      <div class="col">
+        <h2 class="text-center">Select Product A</h2>
+        <select id="productASelect" class="form-select mb-3" aria-label="Select Product A">
+          <option selected disabled>Select Product A</option>
+          <option value="product1">9173WB Chrome Pearl Copper Double Door Refrigerator</option>
+          <option value="product2">9169WB Avante Pearl Burgundy Double Door Refrigerator</option>
+          <option value="product3">Dawlance 9188 LVS 14 CFT LVS Series Refrigerator</option>
+          <option value="product4">DFD 900 Glass Door Inverter Multi Door Refrigerator</option>
+          <option value="product5">DW 6550 C Twin Tub Washing Machine</option>
+          <option value="product6">DWT 255 C Top Load Washing Machine</option>
+          <option value="product7">DWT 270 S LVS Top Load Washing Machine</option>
+          <option value="product8">DW 6100 Single Tub Washer</option>
+          <option value="product9">DDW 1480 Inox Inverter Dishwasher</option>
+          <option value="product10">DDW 1485 Glass Door Inverter Dishwasher</option>
+          <option value="product11">DWEK 7100 Electric Kettle</option>
+          <option value="product12">DWHS 7034 Hair Straightener</option>
+          <option value="product13">Dell SE2222H 22″ FHD LED Monitor</option>
+          <option value="product14">Dell Latitude Laptop 3189</option>
+          <option value="product15">Dell XPS 13 1165 G</option>
+          <option value="product16">Precision 3260 Compact Workstation J5500 Series 5</option>
+          <option value="product17">Dell Multimedia Keyboard-KB216</option>
+          <option value="product18">Dell WM126 Optical Wireless Mouse</option>
+          <option value="product19">Dell Wireless Headset - WL3024</option>
+          <option value="product20">Dell Latitude E7240</option>
+          <option value="product21">Power Bank Plus 65 Wh - PW7015L</option>
+          <option value="product22">Latitude 3540 Laptop</option>
+          <option value="product23">Dell Laptop Charger 65W Watt AC Power Adapter(Power Supply)</option>
+          <option value="product24">Dell in-Ear Headphones IE600</option>
+          <option value="product25">Haier 14 cu ft Digital Inverter Series</option>
+          <option value="product26">Haier 65 Inch 4K LED TV</option>
+          <option value="product27">Haier 1.0 Ton Pearl Inverter</option>
+          <option value="product28">Haier 2.0 Ton Fixed Frequency</option>
+          <option value="product29">Haier HDF-245SD 9 CFT Single Door Deep Freezer</option>
+          <option value="product30">Haier Floor Standing Cabinet AC 2 Ton 24H03</option>
+          <option value="product31">Haier AC remote control</option>
+          <option value="product32">Haier 32 inch Led</option>
+          <option value="product33">Haier Microwave Oven</option>
+          <option value="product34">Haier Microwave Oven HGL-20MXP7</option>
+          <option value="product35">HAIER 15KG AUTOMATIC TOP LOAD WASHING MACHINE</option>
+          <option value="product36">Haier Front Load Washing Machine 8KG</option>
+          <option value="product37">OMEN 16 LAPTOP (2022 INTEL)</option>
+          <option value="product38">HP 15" Laptop w/ 1 year of Microsoft 365 - Natural Silver</option>
+          <option value="product39">HP EliteBook 840 14 inch G10 Notebook PC Wolf Pro Security Edition</option>
+          <option value="product40">HP Pavilion 15-13th Gen Core i5 1335u Deca-Core Processor-Full HD IPS</option>
+          <option value="product41">HP 240 G8 Laptop 4J0N0PA</option>
+          <option value="product42">HP Pavilion Aero Laptop 13-be1097nr, 13.3", Windows 11 Home, AMD Ryzen™ 5</option>
+          <option value="product43">HP Wired-keyboard</option>
+          <option value="product44">HP GK100 GAMING WIRED MECHANICAL KEYBOARD</option>
+          <option value="product45">HP Pavilion Gaming Keyboard 550</option>
+          <option value="product46">HP G940 Gaming Mechanical Mouse</option>
+          <option value="product47">HP Wired Mouse X500</option>
+          <option value="product48">HP 280 Silent Wireless Mouse</option>
+          <option value="product49">HP 23.8" M24fw FHD Monitor</option>
+          <option value="product50">HP EliteDisplay E230t 23-inch Touch Monitor</option>
+          <option value="product51">HP M28w LaserJet Pro All in one wireless Printer</option>
+          <option value="product52">HP LaserJet Pro - 4003dn Printer</option>
+          <option value="product53">HP Color Laser MFP 178nw</option>
+          <option value="product54">HP LJ PRO 100 MFP M183FW PRI</option>
+          <option value="product55">HP OMEN 40L Gaming PC - Core™ i7, RX 6700 XT</option>
+          <option value="product56">HP Pavilion Gaming Desktop PC Pavilion TG01-2003W</option>
+          <option value="product57">HP 280 Pro G8 Core i5 11th Generation</option>
+          <option value="product58">IdeaPad Slim 3i Gen 8 (15, Intel)</option>
+          <option value="product59">Lenovo V55t desktop tower</option>
+          <option value="product60">Lenovo V330 (15)</option>
+          <option value="product61">Lenovo D19-10 Monitor</option>
+          <option value="product62">LENOVO S2 PRO Smart Watch</option>
+          <option value="product63">Lenovo E1 Pro Smartwatch (P1300)</option>
+          <option value="product64">Lenovo Tab P11 Pro Gen 2</option>
+          <option value="product65">Lenovo Tab M7 Gen 3</option>
+          <option value="product66">Lenovo Analog In-Ear Headphone</option>
+          <option value="product67">JLab GO Air POP True Wireless</option>
+          <option value="product68">Lenovo M210 RGB Gaming Mouse</option>
+          <option value="product69">Logitech S150 PC USB Speakers</option>
+          <option value="product70">Galaxy S22 Ultra SM-S908EDRGPKD</option>
+          <option value="product71">Samsung Galaxy A54 5G</option>
+          <option value="product72">Samsung Galaxy Tab S9 (X710)</option>
+            <option value="product73">40" Full HD Flat Smart TV J5500 Series 5 </option>
+            <option value="product74">Samsung Galaxy Watch 6 Bluetooth (44mm)</option>
+            <option value="product75">Samsung Wireless Charger Pad (P1300)</option>
+            <option value="product76">Samsung Galaxy Buds 2 Pro ipx7</option>
+            <option value="product77">Samsung Battery Pack 10000 mAh Power Bank</option>
+            <option value="product78">Samsung Galaxy A04</option>
+            <option value="product79">Samsung Galaxy Note10</option>
+            <option value="product80">43" HD Flat TV H4000 Series 4</option>
+            <option value="product81">Samsung 1.5 Ton Wind-Free AR9500T (AR18ASDCEWK2PM)</option>
+            <option value="product82">HUAWEI MATE 40 PRO</option>
+            <option value="product83">Huawei nova 11</option>
+            <option value="product84">Huawei Nova Y61</option>
+            <option value="product85">Huawei Y7 P</option>
+            <option value="product86">Huawei P50 Pro</option>
+            <option value="product87">Huawei Y7 A</option>
+            <option value="product88">Huawei Free Buds4</option>
+            <option value="product89">Huawei nova 8SE</option>
+            <option value="product90">Huawei mate X pro</option>
+            <option value="product91">Huawei Mate book 13</option>
+            <option value="product92">Huawei FreeBuds 5i</option>
+            <option value="product93">Huawei free clip</option>
+            <option value="product94">98" C735 QLED TV</option>
+            <option value="product95">75" C755 Mini LED 4K TV</option>
+            <option value="product96">65" C845 Mini LED 4K TV</option>
+            <option value="product97">FS Inverter AC Floor Standing - 2 Ton</option>
+            <option value="product98">TAC-24T3-Pro</option>
+            <option value="product99">TAC-12T3-Pro</option>
+            <option value="product100">Breeva Air Purifier</option>
+            <option value="product101">Vacuum Cleaner Sweeva</option>
+            <option value="product102">Elite TAC-18HEG 1.5 Ton</option>
+          <!-- Add more options as needed -->
+        </select>
+        <div id="productAInfo" class="text-center">
+          <!-- Product A image and features will be displayed here -->
+        </div>
+      </div>
+      <div class="col">
+        <h2 class="text-center">Select Product B</h2>
+        <select id="productBSelect" class="form-select mb-3" aria-label="Select Product B">
+          <option selected disabled>Select Product B</option>
+          <option value="product1">9173WB Chrome Pearl Copper Double Door Refrigerator</option>
+          <option value="product2">9169WB Avante Pearl Burgundy Double Door Refrigerator</option>
+          <option value="product3">Dawlance 9188 LVS 14 CFT LVS Series Refrigerator</option>
+          <option value="product4">DFD 900 Glass Door Inverter Multi Door Refrigerator</option>
+          <option value="product5">DW 6550 C Twin Tub Washing Machine</option>
+          <option value="product6">DWT 255 C Top Load Washing Machine</option>
+          <option value="product7">DWT 270 S LVS Top Load Washing Machine</option>
+          <option value="product8">DW 6100 Single Tub Washer</option>
+          <option value="product9">DDW 1480 Inox Inverter Dishwasher</option>
+          <option value="product10">DDW 1485 Glass Door Inverter Dishwasher</option>
+          <option value="product11">DWEK 7100 Electric Kettle</option>
+          <option value="product12">DWHS 7034 Hair Straightener</option>
+          <option value="product13">Dell SE2222H 22″ FHD LED Monitor</option>
+          <option value="product14">Dell Latitude Laptop 3189</option>
+          <option value="product15">Dell XPS 13 1165 G</option>
+          <option value="product16">Precision 3260 Compact Workstation J5500 Series 5</option>
+          <option value="product17">Dell Multimedia Keyboard-KB216</option>
+          <option value="product18">Dell WM126 Optical Wireless Mouse</option>
+          <option value="product19">Dell Wireless Headset - WL3024</option>
+          <option value="product20">Dell Latitude E7240</option>
+          <option value="product21">Power Bank Plus 65 Wh - PW7015L</option>
+          <option value="product22">Latitude 3540 Laptop</option>
+          <option value="product23">Dell Laptop Charger 65W Watt AC Power Adapter(Power Supply)</option>
+          <option value="product24">Dell in-Ear Headphones IE600</option>
+          <option value="product25">Haier 14 cu ft Digital Inverter Series</option>
+          <option value="product26">Haier 65 Inch 4K LED TV</option>
+          <option value="product27">Haier 1.0 Ton Pearl Inverter</option>
+          <option value="product28">Haier 2.0 Ton Fixed Frequency</option>
+          <option value="product29">Haier HDF-245SD 9 CFT Single Door Deep Freezer</option>
+          <option value="product30">Haier Floor Standing Cabinet AC 2 Ton 24H03</option>
+          <option value="product31">Haier AC remote control</option>
+          <option value="product32">Haier 32 inch Led</option>
+          <option value="product33">Haier Microwave Oven</option>
+          <option value="product34">Haier Microwave Oven HGL-20MXP7</option>
+          <option value="product35">HAIER 15KG AUTOMATIC TOP LOAD WASHING MACHINE</option>
+          <option value="product36">Haier Front Load Washing Machine 8KG</option>
+          <option value="product37">OMEN 16 LAPTOP (2022 INTEL)</option>
+          <option value="product38">HP 15" Laptop w/ 1 year of Microsoft 365 - Natural Silver</option>
+          <option value="product39">HP EliteBook 840 14 inch G10 Notebook PC Wolf Pro Security Edition</option>
+          <option value="product40">HP Pavilion 15-13th Gen Core i5 1335u Deca-Core Processor-Full HD IPS</option>
+          <option value="product41">HP 240 G8 Laptop 4J0N0PA</option>
+          <option value="product42">HP Pavilion Aero Laptop 13-be1097nr, 13.3", Windows 11 Home, AMD Ryzen™ 5
+          </option>
+          <option value="product43">HP Wired-keyboard</option>
+          <option value="product44">HP GK100 GAMING WIRED MECHANICAL KEYBOARD</option>
+          <option value="product45">HP Pavilion Gaming Keyboard 550</option>
+          <option value="product46">HP G940 Gaming Mechanical Mouse</option>
+          <option value="product47">HP Wired Mouse X500</option>
+          <option value="product48">HP 280 Silent Wireless Mouse</option>
+          <option value="product49">HP 23.8" M24fw FHD Monitor</option>
+          <option value="product50">HP EliteDisplay E230t 23-inch Touch Monitor</option>
+          <option value="product51">HP M28w LaserJet Pro All in one wireless Printer</option>
+          <option value="product52">HP LaserJet Pro - 4003dn Printer</option>
+          <option value="product53">HP Color Laser MFP 178nw</option>
+          <option value="product54">HP LJ PRO 100 MFP M183FW PRI</option>
+          <option value="product55">HP OMEN 40L Gaming PC - Core™ i7, RX 6700 XT</option>
+          <option value="product56">HP Pavilion Gaming Desktop PC Pavilion TG01-2003W</option>
+          <option value="product57">HP 280 Pro G8 Core i5 11th Generation</option>
+          <option value="product58">IdeaPad Slim 3i Gen 8 (15, Intel)</option>
+          <option value="product59">Lenovo V55t desktop tower</option>
+          <option value="product60">Lenovo V330 (15)</option>
+          <option value="product61">Lenovo D19-10 Monitor</option>
+          <option value="product62">LENOVO S2 PRO Smart Watch</option>
+          <option value="product63">Lenovo E1 Pro Smartwatch (P1300)</option>
+          <option value="product64">Lenovo Tab P11 Pro Gen 2</option>
+          <option value="product65">Lenovo Tab M7 Gen 3</option>
+          <option value="product66">Lenovo Analog In-Ear Headphone</option>
+          <option value="product67">JLab GO Air POP True Wireless</option>
+          <option value="product68">Lenovo M210 RGB Gaming Mouse</option>
+          <option value="product69">Logitech S150 PC USB Speakers</option>
+          <option value="product70">Galaxy S22 Ultra SM-S908EDRGPKD</option>
+          <option value="product71">Samsung Galaxy A54 5G</option>
+          <option value="product72">Samsung Galaxy Tab S9 (X710)</option>
+            <option value="product73">40" Full HD Flat Smart TV J5500 Series 5 </option>
+            <option value="product74">Samsung Galaxy Watch 6 Bluetooth (44mm)</option>
+            <option value="product75">Samsung Wireless Charger Pad (P1300)</option>
+            <option value="product76">Samsung Galaxy Buds 2 Pro ipx7</option>
+            <option value="product77">Samsung Battery Pack 10000 mAh Power Bank</option>
+            <option value="product78">Samsung Galaxy A04</option>
+            <option value="product79">Samsung Galaxy Note10</option>
+            <option value="product80">43" HD Flat TV H4000 Series 4</option>
+            <option value="product81">Samsung 1.5 Ton Wind-Free AR9500T (AR18ASDCEWK2PM)</option>
+            <option value="product82">HUAWEI MATE 40 PRO</option>
+            <option value="product83">Huawei nova 11</option>
+            <option value="product84">Huawei Nova Y61</option>
+            <option value="product85">Huawei Y7 P</option>
+            <option value="product86">Huawei P50 Pro</option>
+            <option value="product87">Huawei Y7 A</option>
+            <option value="product88">Huawei Free Buds4</option>
+            <option value="product89">Huawei nova 8SE</option>
+            <option value="product90">Huawei mate X pro</option>
+            <option value="product91">Huawei Mate book 13</option>
+            <option value="product92">Huawei FreeBuds 5i</option>
+            <option value="product93">Huawei free clip</option>
+            <option value="product94">98" C735 QLED TV</option>
+            <option value="product95">75" C755 Mini LED 4K TV</option>
+            <option value="product96">65" C845 Mini LED 4K TV</option>
+            <option value="product97">FS Inverter AC Floor Standing - 2 Ton</option>
+            <option value="product98">TAC-24T3-Pro</option>
+            <option value="product99">TAC-12T3-Pro</option>
+            <option value="product100">Breeva Air Purifier</option>
+            <option value="product101">Vacuum Cleaner Sweeva</option>
+            <option value="product102">Elite TAC-18HEG 1.5 Ton</option>
+          <!-- Add more options as needed -->
+        </select>
+        <div id="productBInfo" class="text-center">
+          <!-- Product B image and features will be displayed here -->
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer">
+     <!-- Footer -->
+     <section class="contact">
+      <div class="contact-info">
+          <div class="third-info">
+              <h4>Brands</h4>
+              <a href="dawlance.html"><p class="p">Dawlance</p></a>
+              <a href="hp.html"><p class="p">Hp</p></a>
+              <a href="dell.html"><p class="p">Dell</p></a>
+              <a href="tcl.html"><p class="p">TCL</p></a>
+              <a href="lenovo.html"><p class="p">Lenovo</p></a>
+              <a href="haier.html"><p class="p">Haier</p></a>
+              <a href="samsung.html"><p class="p">Samsung</p></a>
+              <a href="huawei.html"><p class="p">Huawei</p></a>
+          </div>
+         
+          <div class="second-info">
+              <h4>Support</h4>
+             <a href="contactus.html"><p class="p">Contact Us</p></a>
+              <a href="aboutus.html"><p class="p">About Us</p></a>
+          </div>
+          <div class="fourth-info">
+              <h4>Company</h4>
+              <a href="blog.html"><p class="p">Blog</p></a>
+              <a href="compare.html"><p class="p">Compare</p></a>
+              <a href="location.html"><p class="p">Location</p></a>
+          </div>
+          
+          <div class="first-info">
+              <div class="five">
+                  <button id="subscribeButton">Subscribe</button>
+                
+              </div>
+              <p class="p">3245 Grant Street long Veiw, <br> TX united kindom 765378</p>
+              <p class="p">+923258674960</p>
+              <p class="p">libertyelectronics@gmail.com</p>
+               
+              <div class="social-icon">
+                  <a href="https://www.facebook.com/"><i class='bx bxl-facebook-circle'id="a" ></i></a>
+                  <a href="https://www.instagram.com/"><i class='bx bxl-instagram'id="b"></i></a>
+                  <a href="https://www.linkedin.com/"><i class='bx bxl-linkedin'id="c" ></i></a>
+                  <a href="https://twitter.com/?lang=en"><i class='bx bxl-twitter'id="d"></i></a>
+                  <a href="https://www.youtube.com/"><i class='bx bxl-youtube'id="e" ></i></a>
+              </div>
+
+
+          </div>
+      </div>
+      <div class="end-text">
+          <p>Copyright © @2024.All Rights Reserved.Design By Liberty Electronics</p>
+      </div>
+  </section>
+
+  </div>
+  <!-- Bootstrap JS and dependencies -->
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.min.js"></script>
+<script src="compare.js"></script>  
+</body>
+</html>

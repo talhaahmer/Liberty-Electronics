@@ -1,0 +1,357 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@1,700&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Protest+Guerrilla&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Protest+Guerrilla&family=Russo+One&display=swap');
+    /* @import url('https://fonts.googleapis.com/css2?family=Protest+Guerrilla&display=swap'); */
+    @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap');
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    .text1{
+        font-size: 35px;
+        /* font-weight: bolder; */
+        margin-top: 20px;
+        /* font-style: italic; */
+        color:#f1f1f7;
+        font-family: 'Orbitron', sans-serif;
+    }
+    header{
+        background: linear-gradient(rgba(8, 8, 8, 0.7) ,rgba(8, 8,8, 0.7)) , url(img/jens-kreuter-ngMtsE5r9eI-unsplash.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        animation: changeimg 5s linear infinite;
+      }
+      @keyframes changeimg {
+        0%{
+          background: linear-gradient(rgba(8, 8, 8, 0.7) ,rgba(8, 8,8, 0.7)), url(img/jens-kreuter-ngMtsE5r9eI-unsplash.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        }
+        25%{
+          background: linear-gradient(rgba(8, 8, 8, 0.7) ,rgba(8, 8,8, 0.7)) , url(img/tomasz-gawlowski-YDZPdqv3FcA-unsplash.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        }
+        50%{
+          background: linear-gradient(rgba(0,0,0,0.7) , rgba(0,0,0,0.7)) , url(img/christopher-gower-m_HRfLhgABo-unsplash\ \(1\).jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        }
+        75%{
+          
+          background: linear-gradient(rgba(8, 8, 8, 0.7) ,rgba(8, 8,8, 0.7)) , url(img/ethan-hoover-vasU4-TlC5I-unsplash.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        }
+    }
+      .text2{
+        color:#dcdcf3;
+        /* margin-top: 50px; */
+        text-align: center;
+      }
+      .count1{
+        color: white;
+      }
+      .counter-section{
+        background: rgb(238,223,218);
+    background: linear-gradient(90deg, rgb(247, 237, 234) 0%, rgb(193, 203, 204) 50%, rgb(236, 222, 204) 100%);
+    padding: 10px 10px;
+      }
+      .numbers{
+        color:rgb(14, 19, 80);
+        font-size: 30px;
+        font-weight: bolder;
+        font-style: italic;
+        }
+        .contact{
+    background-color: #2c2a2a;
+    margin-top: 80px;
+    }
+    .contact-info{
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(160px, auto));
+    }
+    .first-info img{
+        width: 120px;
+        height: auto;
+        /* border-radius: 50%; */
+    }
+    .contact-info h4{
+        margin-top: 20px;
+        color: #ffffff;
+        font-size: 1.2rem;
+        text-transform: uppercase;
+        margin-bottom: 10px;
+        font-weight: bolder;
+    }
+    .contact-info p{
+        color: #d8d0d0;
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 1.5;
+        margin-bottom: 10px;
+        cursor: pointer;
+        transition: all .42s;
+    }
+    a{
+        text-decoration: none;
+    }
+    .contact-info p:hover{
+        color: #ee1c47;
+    
+    }
+    .social-icon i{
+        margin-top: 50px;
+        color: #565656;
+        margin-right: 10px;
+        font-size: 35px;
+        transition: all .42s;
+    }
+    .social-icon i:hover{
+        transform: scale(1.3);
+    }
+    .social-icon #a:hover{
+        color: #4267B3;
+    }
+    .social-icon #b:hover{
+        color: #d00ebf;
+    }
+    .social-icon #c:hover{
+        color: rgba(44, 44, 221, 0.829);
+    }
+    .social-icon #d:hover{
+        color: rgb(8, 174, 230);
+    }
+    .social-icon #e:hover{
+        color: red;
+    }
+    .end-text{
+        color: #d8d0d0;
+        text-align: center;
+        padding: 20px;
+    }
+    .end-text p{
+        color: #8b8686;
+        text-transform: capitalize;
+    }
+    /* For Subscribe Button */
+    #subscribeButton {
+        background-color: red;
+        border: none;
+        color: white;
+        padding: 15px 32px;
+        text-align: center;
+        text-decoration: none;
+        display: inline-block;
+        font-size: 16px;
+        margin-top: 20px;
+        margin-bottom: 20px;
+        margin-left: 32px;
+        cursor: pointer;
+        border-radius: 8px;
+      }
+      h4{
+        margin-left: 40px;
+      }
+      .p{
+        margin-left: 40px;
+      }
+      .card{
+        border-radius: 10px;
+        box-shadow: rgba(85, 84, 84, 0.25) 0px 54px 55px, rgba(100, 99, 99, 0.12) 0px -12px 30px, rgba(20, 19, 19, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(99, 97, 97, 0.09) 0px -3px 5px;
+      cursor: pointer;
+      padding: 30px 50px;
+      height: 200px;
+      transition: 0.5s normal ease-in;
+      }
+      .card:hover{
+        height: 250px;
+      }
+      .imgbox{
+        width: 100%;
+        height: 85%;
+        transform: translateY(-30px);
+    }
+  
+    img{
+        width: 100%;
+        /* height: 90px; */
+        border-radius: 10px;
+        box-shadow: rgba(0, 0, 0, 0.3) ;
+      }
+      .card-body{
+        padding: 10px 20px ;
+        text-align: center;
+        transform: translatey(-100px);
+        opacity: 0;
+        transition: 1.5s;
+    }
+    .card:hover .card-body{
+        opacity: 1;
+        transform: translateY(30px);
+      }
+      .explore-brands p{
+        font-size: 20px;
+        font-weight: lighter;
+        font-style: italic;
+      }
+    /* for extra small screen  */
+    @media (max-width: 575px){
+            .card{
+              width: 200px;
+              height: 150px;
+              margin-left: 90px;
+            }
+            .imgbox img{
+              width: 140%;
+              height: 10vh;
+              margin-left: -18px;
+            }
+            .text1{
+              font-size: 18px;
+            }
+            .banner{
+              height: 26vh;
+            }
+            .numbers{
+              font-size: 17px;
+            }
+            h1{
+              font-size: 20px;
+              margin-top: -27px;
+            }
+            .explore-brands p{
+              font-size: 15px;
+            }
+            .text2{
+              margin-top: 20px;
+            }
+    
+          }  
+    /* for mobile phones  */
+          @media (min-width: 576px) and (max-width: 768px){
+            .text2{
+              font-size: 25px;
+              margin-top: 26px;
+            }
+            .text1{
+              font-size: 33px;
+            }
+            .banner{
+              height: 40vh;
+            }
+            .numbers{
+              font-size: 20px;
+            }
+            h1{
+              font-size: 24px;
+              margin-top: -3px;
+            }
+            .card{
+              width: 220px;
+              height: 150px;
+            }
+            .imgbox img{
+              width: 120%;
+              height: 15vh;
+              margin-left: -10px;
+            }
+            .explore-brands p{
+              font-size: 15px;
+            }
+          }
+         /* for medium screen  */
+          @media (min-width: 769px) and (max-width:992px){
+            .text2{
+              font-size: 35px;
+              margin-top: 28px;
+            }
+           
+            .banner{
+              height: 55vh;
+            }
+            .text1{
+              font-size: 40px;
+            }
+            h1{
+              font-size: 25px;
+              margin-top: -26px;
+            }
+            .card{
+              width: 250px;
+              height: 200px;
+            }
+            .numbers{
+              font-size: 20px;
+            }
+            .imgbox img{
+              width: 100%;
+              height: 16vh;
+              margin-left: 5px;
+            }
+            .explore-brands p{
+              font-size: 20px;
+            }
+          }
+          /* for large screens  */
+          @media(min-width: 992px) and (max-width:1199px){
+            .text2{
+              font-size: 45px;
+              margin-top: 25px;
+            }
+            .text1{
+              font-size: 35px;
+            }
+            h1{
+              font-size: 28px;
+            }
+            .explore-brands p{
+              font-size: 20px;
+            }
+            .imgbox img
+            {
+              margin-left: -25px;
+              width:145%;
+              height: 16vh;
+            }
+            .numbers{
+              font-size: 20px;
+            }
+            .banner{
+              height: 60vh;
+            }
+    
+          }
+    
+          /* for extra large screen  */
+    @media(min-width:1200px){
+      .text2{
+        font-size: 40px;
+        font-style: italic;
+        margin-top: 150px;
+      }
+      h1{
+        font-size: 35px;
+        margin-top: -11px;
+      }
+      .card{
+        width: 280px;
+        height: 190px;
+      }
+      .imgbox img{
+        width:100%;
+        height: 20vh;
+      }
+      .banner{
+        height: 75vh;
+      }
+      .text1{
+        font-size: 35px;
+      }
+    }
